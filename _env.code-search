@@ -1,0 +1,14 @@
+# Query: .env
+# ContextLines: 1
+
+2 resultados - 2 arquivos
+
+README.md:
+  85  sst-secure
+  86: ## nfmnmycijqcyjnckiovm Variáveis de ambiente (.env.local)
+  87  sa-east-1
+
+supabase_schema.sql:
+  163  -- ============================================================
+  164: -- VARIÁVEIS DE AMBIENTE NECESSÁRIAS (.env.local)
+  165  -- ============================================================
