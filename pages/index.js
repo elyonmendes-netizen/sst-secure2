@@ -43,7 +43,7 @@ export default function Home() {
       supabase.from('epis_estoque').select('*').order('nome'),
       supabase.from('colaboradores').select('*').order('nome'),
       supabase.from('maquinas').select('*').order('nome'),
-      supabase.from('config_empresa').select('*').limit(1).single().catch(() => ({ data: null })),
+      supabase.from('config_empresa').select('*').limit(1).maybeSingle(),
     ])
     setState(prev => ({
       ...prev,
